@@ -240,7 +240,7 @@ comments:
   # https://twikoo.js.org/
   twikoo:
     js: https://gcore.jsdelivr.net/npm/twikoo@1.6/dist/twikoo.all.min.js # 建议锁定版本
-    envId: https://tl.f12ahs.top
+    envId:
 
   # Waline
   # https://waline.js.org/
