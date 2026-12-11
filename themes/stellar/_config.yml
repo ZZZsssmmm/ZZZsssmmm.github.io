@@ -194,7 +194,7 @@ search:
 
 ######## Comments ########
 comments:
-  service: 
+  service: twikoo
   comment_title: 快来参与讨论吧~
   lazyload: false # true / false
   # beaudar
@@ -240,7 +240,7 @@ comments:
   # https://twikoo.js.org/
   twikoo:
     js: https://gcore.jsdelivr.net/npm/twikoo@1.6/dist/twikoo.all.min.js # 建议锁定版本
-    envId: 
+    envId: https://tl.f12ahs.top
 
   # Waline
   # https://waline.js.org/
